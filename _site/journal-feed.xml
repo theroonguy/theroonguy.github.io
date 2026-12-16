@@ -1,4 +1,54 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/journal-feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-12-10T00:27:19-05:00</updated><id>http://localhost:4000/journal-feed.xml</id><title type="html"> | Journal</title><entry><title type="html">What I Learned Making The Obelisk</title><link href="http://localhost:4000/journal/2026-11-20-what-i-learned-making-the-obelisk" rel="alternate" type="text/html" title="What I Learned Making The Obelisk" /><published>2026-12-10T00:21:00-05:00</published><updated>2026-12-10T00:21:00-05:00</updated><id>http://localhost:4000/journal/what-i-learned-making-the-obelisk</id><content type="html" xml:base="http://localhost:4000/journal/2026-11-20-what-i-learned-making-the-obelisk"><![CDATA[<div class="blog_image right">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/journal-feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2026-12-16T11:21:29-05:00</updated><id>http://localhost:4000/journal-feed.xml</id><title type="html"> | Journal</title><entry><title type="html">What I Learned Making POMODESKO</title><link href="http://localhost:4000/journal/2026-12-10-making-pomodesko" rel="alternate" type="text/html" title="What I Learned Making POMODESKO" /><published>2026-12-11T12:15:00-05:00</published><updated>2026-12-11T12:15:00-05:00</updated><id>http://localhost:4000/journal/making-pomodesko</id><content type="html" xml:base="http://localhost:4000/journal/2026-12-10-making-pomodesko"><![CDATA[<div class="blog_image right">
+    <img src="/img/pomodesko/pomodesko.gif" />
+    <p>All the print tests I used making POMODESKO.</p>
+</div>
+
+<p>3d printing techniques</p>
+<ul>
+  <li>snap fits</li>
+  <li>tolerances</li>
+  <li>making modular pieces to avoid reprinting</li>
+  <li>making lasting parts — pla fatigue, warping, screws getting loose over time</li>
+  <li>latches and hooks</li>
+  <li>gears</li>
+  <li>springs</li>
+  <li>improving print quality — slower outer walls</li>
+</ul>
+
+<p>cad techniques</p>
+<ul>
+  <li>importing as many 3d models as possible</li>
+  <li>avoiding cylical relations – base off of OTS parts</li>
+  <li>using variables for easier modification</li>
+  <li>printing without/with minimal supports</li>
+  <li>design for assembly – order of assembly, space for allen keys for bolts, etc.</li>
+  <li>hard stops-datum points</li>
+  <li>flexible sub assemblies for organization</li>
+</ul>
+
+<p>components used</p>
+<ul>
+  <li>usb c pd</li>
+  <li>neopixel ring</li>
+  <li>stepper motor/haptic feedback</li>
+  <li>magnetic encoder</li>
+  <li>limit switch</li>
+  <li>servos and their limits</li>
+</ul>
+
+<p>quick fixes</p>
+<ul>
+  <li>using paper to wedge things</li>
+  <li>tape to layer thickness</li>
+  <li></li>
+</ul>
+
+<div class="blog_image right">
+    <img src="/img/pomodesko/print-tests.jpg" />
+    <p>All the print tests I used making POMODESKO.</p>
+</div>
+
+<iframe style="display: block; margin: auto" width="80%" height="300px" src="https://www.youtube.com/embed/sNkMjk6K9xA?si=XYezTjFV5RChqmbT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>]]></content><author><name></name></author><category term="mechatronics" /><category term="3d printing" /><summary type="html"><![CDATA[All the print tests I used making POMODESKO.]]></summary></entry><entry><title type="html">What I Learned Making The Obelisk</title><link href="http://localhost:4000/journal/2026-12-10-what-i-learned-making-the-obelisk" rel="alternate" type="text/html" title="What I Learned Making The Obelisk" /><published>2026-12-10T00:21:00-05:00</published><updated>2026-12-10T00:21:00-05:00</updated><id>http://localhost:4000/journal/what-i-learned-making-the-obelisk</id><content type="html" xml:base="http://localhost:4000/journal/2026-12-10-what-i-learned-making-the-obelisk"><![CDATA[<div class="blog_image right">
     <img src="/img/gamedev/the_obelisk.png" />
     <p>The cover image I made quickly in GIMP.</p>
 </div>

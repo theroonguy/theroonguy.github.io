@@ -3,16 +3,17 @@ layout: node
 back: index
 title: Engineering
 full_width: true
+stylesheets:
+  - /styles/engineering.css
 ---
 
-<br>
-<div style="margin: auto; display: grid; grid-template-columns: 1fr 3fr; gap: 20px; max-width: 800px;">
-  <div style="width: 300px; height: 300px; overflow: hidden; border-radius: 15px;">
-    <img src="/img/portrait-dithered.png" style="width: 300px; height: 300px;object-fit: cover; transform: scale(1.5); top: 10px; right: 40px; position: relative;">
+<section class="engineering-intro">
+  <div class="portrait">
+    <img src="/img/portrait-dithered.png" alt="Portrait of Haroon Amanullah">
   </div>
-  <div>
-    <!-- <h1 style="font-size: 3rem;">Haroon Amanullah</h1> -->
-    <p style="font-size: 1.1rem;">
+
+  <div class="statement">
+    <p>
       Hi, my name is <b>Haroon Amanullah</b>. I'm a fourth-year <b>Mechanical Engineering</b> undergraduate at the University of Maryland, pursuing a minor in <b>Nanoscale Science and Technology</b>. 
       <br>
       <div class="significant">
@@ -20,196 +21,195 @@ full_width: true
       </div>
     </p>
   </div>
-</div>
-
-<!-- <h2>01 / MOTIVATION</h2> -->
-
-
-
-<div class="middle">
-  <br>
-  My love for <b>mechanical engineering</b> started with Lego and origami, grew through robotics in high school, and eventually became a passion for using those skills to build solutions to real-world problems. Since then, I've developed technical and communication skills across the board that I now hope to use in the energy or biomedical industry.
-</div>
-
-<h2>// SELECTED WORK</h2>
-
-<section class="selected_work" style="background-color: rgb(182, 203, 212);">
-  <img src="/img/cat_tower/cat_tower_wide.jpg" style="width: 40vw; height: 85vh; object-fit: cover; margin: 30px; z-index: 40; position: absolute;">
-
-  <h1 style="position: absolute; top: 20px; left: 45vw;">Cat Tower</h1>
-  <p style="position: absolute; top: 90px; left: 45vw;">PERSONAL PROJECT</p>
-  <div style="position: absolute; top: 93px; left: 63vw; display: flex; gap: 5px;">
-    <p class="skill-tag">SolidWorks</p>
-    <p class="skill-tag">Fabrication</p>
-    <p class="skill-tag">Project Planning</p>
-  </div>
-  <p style="position: absolute; top: 120px; left: 45vw; width: 30vw;"><b>Problem: Build a sturdier, taller, aesthetically pleasing cat tower <i>from scratch</i>.</b></p>
-
-  <video src="/img/cat_tower/CatTowerAssembly.mp4" autoplay muted loop playsinline style="width: 20vw; height: 30vh; object-fit: cover; position: absolute; right: 30px; top: 140px; z-index: 5;">
-    Your browser does not support the video tag.
-  </video>
-  <div class="info_box" style=" width: 38vw; right: 10vw; top: 22vh;">
-    <h3 style="font-family: Bruno Ace;">Design: SolidWorks</h3>
-    <p style="margin-right: 120px;">
-      The tower needed to be over 6 feet tall without becoming unstable, while not visually taking up too much space and fitting in with the room's furniture. I used 2 angled structural members that kept the center of mass close to the wall.
-    </p>
-  </div>
-
-  <div class="info_box" style="width: 47vw; bottom: 8vh; padding-left: 23vw; right: 10px;">
-    <h3 style="font-family: Bruno Ace;">Fabrication</h3>
-    <p>
-      I priced out the <i>wood</i>, <i>fasteners</i>, and <i>tools</i> and methodically scheduled a building period of less than 2 weeks.
-      <br><br>
-    </p>
-    <h3 style="font-family: Bruno Ace;">Result</h3>
-    <p>
-      Our two cats love scrambling across the tower and it has remained stable. Importantly, this gave me a chance to take a project from an idea and CAD model through material procurement and into assembly.
-    </p>
-  </div>
-
-  <a href="/projects/cat_tower" style="position: absolute; bottom: 30px; right: 30px;"><h2 style="font-family: Bruno Ace;">SEE MORE >></h2></a>
 </section>
 
-<section class="selected_work" style="background-color: rgb(165, 217, 212);">
-  <h1 style="padding-left: 30px; padding-top: 30px;">Microfluidics</h1>
-  <div style="padding-left: 30px; display: flex; gap: 30px">
-    <p>RESEARCH</p>
-    <div style="display: flex; gap: 5px; height: min-content; margin-top: 3px;">
+<section class="experience experience--pomodesko">
+  <div class="title">
+    <h1>POMODESKO</h1>
+    <div class="type">
+      MECHATRONICS PROJECT
+    </div>
+    <div class="tags">
+      <p class="skill-tag">3D Printing</p>
+      <p class="skill-tag">Design for Assembly</p>
+      <p class="skill-tag">Product Development</p>
+    </div>
+  </div>
+  <div class="description">An aesthetic, motorized desktop study tool with a locking phone tray.</div>
+
+  <img class="big-image" src="/img/pomodesko/pomodesko.gif">
+  <div class="info-box">
+    <h2>Precision 3D Printing</h2>
+    <p>Using SolidWorks to iterate over dozens of tests, I developed a design with precise snap-fit joints, springs, gears, mounts, and latches.</p>
+  </div>
+
+  <img class="big-image image-2" src="/img/pomodesko/wiring.png">
+  <div class="info-box box-2">
+    <h2>Electronic Integration</h2>
+    <p>I combined a stepper motor with a magnetic encoder to create a haptic dial, an LED ring to provide visual feedback, and servo motors with a limit switch to create tactile buttons and unlocking latches.</p>
+  </div>
+
+  <div class="see-more">
+    <a href="/projects/pomodesko">See More</a>
+  </div>
+</section>
+
+<section class="experience experience--narrow">
+  <div class="title">
+    <h1>Cat Tower</h1>
+    <div class="type">
+      PERSONAL PROJECT
+    </div>
+    <div class="tags">
+      <p class="skill-tag">SolidWorks</p>
+      <p class="skill-tag">Fabrication</p>
+      <p class="skill-tag">Project Planning</p>
+    </div>
+  </div>
+  <div class="description"><b>Problem: Build a sturdier, taller, aesthetically pleasing cat tower <i>from scratch</i>.</b></div>
+
+  <img class="big-image" src="/img/cat_tower/cat_tower_wide.jpg">
+  <div class="info-box">
+    <h2>Design: SolidWorks</h2>
+    <p>The tower needed to be over 6 feet tall without becoming unstable, while not visually taking up too much space and fitting in with the room's furniture. I used 2 angled structural members that kept the center of mass close to the wall.</p>
+  </div>
+
+  <video class="big-image image-2" src="/img/cat_tower/CatTowerAssembly.mp4" autoplay muted loop playsinline>
+    Your browser does not support the video tag.
+  </video>
+  <div class="info-box box-2">
+    <h2>Fabrication</h2>
+    <p>I priced out the <i>wood</i>, <i>fasteners</i>, and <i>tools</i> and methodically scheduled a building period of less than 2 weeks.<br><br></p>
+    <h2>Result</h2>
+    <p>Our two cats love scrambling across the tower and it has remained stable. Importantly, this gave me a chance to take a project from an idea and CAD model through material procurement and into assembly.</p>
+  </div>
+
+  <div class="see-more">
+    <a href="/projects/cat_tower">SEE MORE &gt;&gt;</a>
+  </div>
+</section>
+
+<section class="experience experience--microfluidics">
+  <div class="title">
+    <h1>Microfluidics</h1>
+    <div class="type">
+      RESEARCH
+    </div>
+    <div class="tags">
       <p class="skill-tag">Resin 3D Printing</p>
       <p class="skill-tag">Design of Experiments</p>
       <p class="skill-tag">PDMS</p>
     </div>
   </div>
-  <p style="padding-left: 30px; width: 30vw;"><b>Applying mechanical engineering design to biomedical diagnosing.</b></p>
+  <div class="description"><b>Applying mechanical engineering design to biomedical diagnosing.</b></div>
 
-  <img src="/img/microfluidics/interface_cast.jpg" style="width: 60vw; height: 30vh; position: absolute; left: 30px; object-fit: cover; bottom: 30px; object-position: 50% 60%; z-index: 2;">
-
-  <iframe style="position: absolute; right: 30px; top: 10vh; width: 50vw; height: min(40vh, 350px); z-index: 5;" src="https://docs.google.com/presentation/d/e/2PACX-1vTLhwui4F1bqNEXFAqPbkBC8qoiGJCRDYbGOUGd5FxrbdhfXi2YzE-hQmP85ZUs9YnTfmFYzIRUquUu/pubembed?start=true&loop=true&delayms=3000" frameborder="0" width="400px" height="300px" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
-
-  <div class="info_box" style=" width: 38vw; left: 30px; top: 25vh; padding-right: 20vw">
-    <h3 style="font-family: Bruno Ace;">Resin Interface</h3>
-    <p style="margin-right: 120px;">
-      Using SolidWorks to design experimental tests, I developed a methodical process to evaluat the potential of a high-flexibility resin as a PDMS substitute in a multiplexer interface.
-    </p>
+  <img class="big-image" src="/img/microfluidics/interface_cast.jpg">
+  <div class="info-box">
+    <h2>Resin Interface</h2>
+    <p>Using SolidWorks to design experimental tests, I developed a methodical process to evaluat the potential of a high-flexibility resin as a PDMS substitute in a multiplexer interface.</p>
   </div>
 
-  <div class="info_box" style=" width: 38vw; right: 30px; bottom: 15vh; padding-left: 20vw;">
-    <h3 style="font-family: Bruno Ace; justify-self: right;">PDMS Casting</h3>
-    <p style="margin-left: 120px;justify-content: right;">
-      I learned how to 3d print molds using resin and cast PDMS inside to achieve micron-scale channels.
-    </p>
+  <iframe class="big-image image-2" src="https://docs.google.com/presentation/d/e/2PACX-1vTLhwui4F1bqNEXFAqPbkBC8qoiGJCRDYbGOUGd5FxrbdhfXi2YzE-hQmP85ZUs9YnTfmFYzIRUquUu/pubembed?start=true&loop=true&delayms=3000" frameborder="0" width="400px" height="300px" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+  <div class="info-box box-2">
+    <h2>PDMS Casting</h2>
+    <p>I learned how to 3d print molds using resin and cast PDMS inside to achieve micron-scale channels.</p>
   </div>
 
-  <a href="/nodes/microfluidics-research" style="position: absolute; bottom: 30px; right: 30px;"><h2 style="font-family: Bruno Ace;">SEE MORE >></h2></a>
+  <div class="see-more">
+    <a href="/nodes/microfluidics-research">SEE MORE &gt;&gt;</a>
+  </div>
 </section>
 
-<section class="selected_work" style="background-color: rgb(222, 190, 224);">
-  <h1 style="font-size: 2.8rem; padding-left: 30px; padding-top: 30px;">Technical Analyses and Writing</h1>
-  <div style="display: flex; gap: 15px; padding-left: 30px">
-    <p>WRITING</p>
-    <div style="display: flex; gap: 5px; margin-top: 3px; height: min-content;">
+<section class="experience experience--flipped experience--writing">
+  <div class="title">
+    <h1>Technical Analyses and Writing</h1>
+    <div class="type">
+      WRITING
+    </div>
+    <div class="tags">
       <p class="skill-tag">Communication</p>
       <p class="skill-tag">Analysis</p>
       <p class="skill-tag">Research</p>
     </div>
   </div>
-  <p style="padding-left: 30px; width: 30vw;"><b>Goal:</b> Research, understand, and analyze relevant topics.</p>
+  <div class="description"><b>Goal:</b> Research, understand, and analyze relevant topics.</div>
 
-  <div style="width: 40vw; background-color: rgb(188, 163, 212); margin: 45px; padding: 15px;">
-    <h3 style="font-family: Bruno Ace;">Artificial Intelligence</h3>
-    <div style="display: grid;">
-      <a href="/writings/healthtech-analysis" class="journal_bar">HealthTech Case Study Comparison</a>
-      <a href="/writings/the-energy-ai-paradox" class="journal_bar">The Energy AI Paradox</a>
-      <a href="/writings/the-energy-ai-paradox" class="journal_bar">Empathy in the Age of Automation</a>
-    </div>
-  </div>
-
-  <div style="position: absolute; width: 35vw; right: 0px; top: 90px; background-color: rgb(188, 163, 212); margin: 45px; padding: 15px;">
-    <h3 style="font-family: Bruno Ace;">Fuel Cells</h3>
-
-    <div style="display: grid">
-      <a href="/writing/soecs-for-decarbonization" class="journal_bar">Solid Oxide Electrolyzer Cells (SOECs) for Decarbonization</a>
-    </div>
-  </div>
-
-  <div style="position: absolute; width: 35vw; right: 0px; top: 40vh; background-color: rgb(188, 163, 212); margin: 45px; padding: 15px;">
-    <h3 style="font-family: Bruno Ace;">Pedagogy</h3>
-
-    <div style="display: grid">
-      <a href="/writing/soecs-for-decarbonization" class="journal_bar">An ENES100 Redesign</a>
-      <a href="/writing/soecs-for-decarbonization" class="journal_bar">Solar Class Lab Manual</a>
-    </div>
-  </div>
-
-  <img src="/img/healthtech-comparison.png" style="width: min(30vw, 300px); position: absolute; left: 30px; bottom: 30px;">
-
-  <a href="/writings" style="position: absolute; bottom: 30px; right: 30px;"><h2 style="font-family: Bruno Ace;">SEE MORE >></h2></a>
-</section>
-
-<section class="selected_work" style="background-color: rgb(165, 217, 212);">
-  <img src="/img/enes100/enes100_team1.jpg" style="width: 32vw; height: 40vh; object-fit: cover; margin: 30px; z-index: 2; position: absolute;">
-  <img src="/img/enes100/enes100_team2.jpg" style="width: 20vw; height: 25vh; object-fit: cover; margin: 15px; z-index: 1; position: absolute; top: 18vh; right: 15px;">
-
-  <img src="/img/ra_de/dorm.jpg" style="width: 40vw; right: 30px; bottom: 30px; position: absolute; z-index: 2; height: min(40vh, 300px); object-fit: cover;">
-
-  <h1 style="position: absolute; top: 20px; left: 45vw;">Teaching</h1>
-  <p style="position: absolute; top: 90px; left: 45vw;">Mentoring Roles</p>
-  <div style="position: absolute; top: 93px; left: 63vw; display: flex; gap: 5px;">
-    <p class="skill-tag">Communication</p>
-    <p class="skill-tag">Mentoring</p>
-  </div>
-  <p style="position: absolute; top: 120px; left: 45vw; width: 30vw;"><b>Teaching, supporting, and guiding students in their engineering journeys.</b></p>
-
-  <div class="info_box" style=" width: 38vw; left: 22vw; top: 20vh; padding-left: 10vw; padding-right: 5vw;">
-    <h3 style="font-family: Bruno Ace; justify-self: right;">ENES100 Teaching Fellow</h3>
-    <p style="margin-left: 30px;justify-content: right;">
-      I delivered interactive lessons and activities to classes of 40 focused on engineering fundamentals, and helped guide teams of 8 to design, prototype, and test autonomous robots.
+  <img class="big-image" src="/img/healthtech-comparison.png">
+  <div class="info-box">
+    <h2>Artificial Intelligence</h2>
+    <p>
+      <a href="/writings/healthtech-analysis">HealthTech Case Study Comparison</a><br>
+      <a href="/writings/the-energy-ai-paradox">The Energy AI Paradox</a><br>
+      <a href="/writings/the-energy-ai-paradox">Empathy in the Age of Automation</a>
     </p>
   </div>
 
-  <div style="left: 30px; width: 40vw; top: 50vh; position: absolute; background-color: rgb(130, 196, 196); padding: 10px; transform: skewX(-3deg);">
-    <i><b>“Haroon was incredibly helpful and a good mediator in group discussions, providing students with helpful feedback that overall benefitted our project as a whole. I would strongly recommend him as a TA to any future students.”</b><br>
-    <div style="text-align: right;">- ENES100 Student</div>
-    </i>
-  </div>
-
-  <div class="info_box" style=" width: 48vw; left: 15px; bottom: 15px; padding-right: 10vw;">
-    <h3 style="font-family: Bruno Ace; justify-self: left;">Discovering Engineering Camp RA</h3>
-    <p style="justify-content: left;">
-      I supervised and supported a cohort of high-school students in a residential engineering program, produced and edited 2 video montage showcases and managed medication distribution.
+  <div class="info-box box-2">
+    <h2>Fuel Cells</h2>
+    <p><a href="/writing/soecs-for-decarbonization">Solid Oxide Electrolyzer Cells (SOECs) for Decarbonization</a></p>
+    <h2>Pedagogy</h2>
+    <p>
+      <a href="/writing/soecs-for-decarbonization">An ENES100 Redesign</a><br>
+      <a href="/writing/soecs-for-decarbonization">Solar Class Lab Manual</a>
     </p>
   </div>
 
-  <a href="/projects/cat_tower" style="position: absolute; bottom: 40vh; right: 30px;"><h2 style="font-family: Bruno Ace;">SEE MORE >></h2></a>
+  <div class="see-more">
+    <a href="/writings">SEE MORE &gt;&gt;</a>
+  </div>
 </section>
 
-<h2>03 / OTHER WORK</h2>
-
-<div style="display: grid; grid-template-columns: 200px auto; margin-block: 45px;">
-  <div class="side_heading">
-    <h1>CAD</h1>
+<section class="experience experience--teaching">
+  <div class="title">
+    <h1>Teaching</h1>
+    <div class="type">
+      Mentoring Roles
+    </div>
+    <div class="tags">
+      <p class="skill-tag">Communication</p>
+      <p class="skill-tag">Mentoring</p>
+      <p class="skill-tag">Leadership</p>
+    </div>
   </div>
-  <div>
+  <div class="description"><b>Teaching, supporting, and guiding students in their engineering journeys.</b></div>
+
+  <img class="big-image" src="/img/enes100/enes100_team1.jpg">
+  <div class="info-box">
+    <h2>ENES100 Teaching Fellow</h2>
+    <p>I delivered interactive lessons and activities to classes of 40 focused on engineering fundamentals, and helped guide teams of 8 to design, prototype, and test autonomous robots.</p>
+    <!-- <img src="/img/enes100/enes100_team2.jpg" style="width: 100%; height: auto;"> -->
+    <p><i><b>“Haroon was incredibly helpful and a good mediator in group discussions, providing students with helpful feedback that overall benefitted our project as a whole. I would strongly recommend him as a TA to any future students.”</b><br>
+    <span style="display: block; text-align: right;">- ENES100 Student</span>
+    </i></p>
+  </div>
+
+  <img class="big-image image-2" src="/img/ra_de/dorm.jpg" style="height: 50%; margin-block: auto;">
+  <div class="info-box box-2">
+    <h2>Discovering Engineering Camp RA</h2>
+    <p>I supervised and supported a cohort of high-school students in a residential engineering program, produced and edited 2 video montage showcases and managed medication distribution.</p>
+  </div>
+
+  <div class="see-more">
+    <a href="/projects/cat_tower">SEE MORE &gt;&gt;</a>
+  </div>
+</section>
+
+<section class="experience experience--flipped experience--other-work">
+  <div class="title">
+    <h1>03 / OTHER WORK</h1>
+  </div>
+
+  <img class="big-image" src="/img/CAD-car.jpg">
+  <div class="info-box">
+    <h2>CAD</h2>
     <p>I am proficient in <b>SolidWorks</b>, and I have used it to model complex assemblies using both surface and solid modeling methods.</p>
-    <img src="/img/CAD-car.jpg" style="width: 400px;">
-    <a href="/projects/surface-modeling-final"><img src="/img/rendered-surface-ship.png" style="width: 400px;"></a>
+    <a href="/projects/surface-modeling-final"><img src="/img/rendered-surface-ship.png" style="width: 100%; height: auto;"></a>
   </div>
-</div>
 
-<div style="display: grid; grid-template-columns: 200px auto; margin-block: 45px;">
-  <div class="side_heading" style="background-color: rgb(147, 225, 151);">
-    <h1>FABRICATION</h1>
-  </div>
-  <div>
+  <img class="big-image image-2" src="/img/cat_tower/cats_on_tower.jpg">
+  <div class="info-box box-2">
+    <h2>FABRICATION</h2>
     <p>I frequently design complex parts for SLA and FDM <b>3D printing</b>, <b>laser cutting</b>, and woodworking power tools such as band-saws, circular saws, drill presses, and so on.</p>
-    <img src="/img/cat_tower/cats_on_tower.jpg" style="width: 300px;">
-    <img src="/img/rosie-earrings.jpg" style="width: 300px;">
+    <img src="/img/rosie-earrings.jpg" style="width: 100%; height: auto;">
   </div>
-</div>
-
-<h2>04 / EXPERIENCE</h2>
-
-- SapientAI
-- UWI
-- UTF
-- RA
+</section>

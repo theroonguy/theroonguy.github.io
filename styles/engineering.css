@@ -1,0 +1,358 @@
+section.engineering-intro {
+  display: grid;
+  grid-template-columns: minmax(14rem, 0.8fr) minmax(0, 1.6fr);
+  grid-template-areas: "portrait statement";
+
+  align-items: center;
+  gap: var(--eng-gap);
+  width: min(100%, 80rem);
+  margin-inline: auto;
+  max-width: 800px;
+}
+
+section.engineering-intro .portrait {
+  width: min(100%, 18rem);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  justify-self: center;
+  grid-area: "portrait";
+}
+
+section.engineering-intro .portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+section.engineering-intro .statement {
+  margin-inline: 2rem;
+  grid-area: statement;
+}
+
+section.experience {
+  display: grid;
+  width: 100vw;
+  height: 90vh;
+  background-color: var(--experience-background, rgb(235, 173, 129));
+  margin: 0;
+  padding-left: 45px;
+  padding-top: 20px;
+  transform: translateX(-75px);
+  grid-template-areas: "title title title"
+    "description big-image-1 big-image-1"
+    "info-box-1 big-image-1 big-image-1"
+    "big-image-2 big-image-1 big-image-1"
+    "big-image-2 info-box-2 info-box-2"
+    "big-image-2 . see-more"
+    ". . see-more";
+  grid-template-rows: 1fr 0.5fr 1.5fr 0.5fr 1.5fr 1fr 0.2fr;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 20px;
+  margin-block: 10px;
+  overflow: hidden;
+}
+
+section.experience--pomodesko {
+  --experience-background: rgb(217, 168, 165);
+}
+
+section.experience--cat-tower {
+  --experience-background: rgb(182, 203, 212);
+}
+
+section.experience--microfluidics {
+  --experience-background: rgb(165, 217, 212);
+}
+
+section.experience--writing {
+  --experience-background: rgb(222, 190, 224);
+}
+
+section.experience--teaching {
+  --experience-background: rgb(130, 196, 196);
+}
+
+section.experience--other-work {
+  --experience-background: rgb(147, 225, 151);
+}
+
+section.experience--flipped {
+  grid-template-areas: "title title title"
+    "big-image-1 big-image-1 description"
+    "big-image-1 big-image-1 info-box-1"
+    "big-image-1 big-image-1 big-image-2"
+    "info-box-2 info-box-2 big-image-2"
+    "see-more . big-image-2"
+    "see-more . .";
+  grid-template-columns: 1fr 1fr 2fr;
+}
+
+section.experience--flipped .info-box {
+  transform: translateX(-33.333%);
+  text-align: right;
+}
+
+section.experience--flipped .info-box p {
+  padding-right: 0;
+  padding-left: 24vw;
+}
+
+section.experience--flipped .info-box.box-2 {
+  width: 150%;
+  transform: translateX(8%);
+  text-align: left;
+}
+
+section.experience--flipped .info-box.box-2 p {
+  padding-left: 0;
+  padding-right: 24vw;
+}
+
+section.experience--flipped .see-more {
+  justify-self: start;
+}
+
+section.experience--narrow {
+  grid-template-areas: "title title big-image-2 ."
+    "description description big-image-2 ."
+    "big-image-1 . big-image-2 ."
+    "big-image-1 info-box-1 big-image-2 ."
+    "big-image-1 info-box-2 big-image-2 ."
+    "big-image-1 info-box-2 see-more ."
+    "big-image-1 . see-more . "
+    ". . . .";
+  grid-template-columns: 3fr 0.5fr 3fr 0.2fr;
+  grid-template-rows: 0.8fr 0.3fr 0.2fr 1.5fr 1.5fr 0.5fr 0.5fr;
+}
+
+section.experience .type1 {
+  grid-template-areas: "title";
+}
+
+section.experience .title {
+  display: grid;
+  grid-area: title;
+  grid-template-areas: "title title"
+    "type tags";
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 2fr 1fr;
+  height: 100px;
+  max-width: 700px;
+  gap: 10px;
+}
+
+section.experience .title h1 {
+  color: var(--background);
+  grid-area: title;
+  font-size: min(4rem, 10vw);
+}
+
+section.experience .title .type {
+  color: var(--background);
+  grid-area: type;
+  display: flex;
+}
+
+section.experience .title .tags {
+  grid-area: tags;
+  display: flex;
+  gap: 5px;
+  transform: translateY(-12px);
+}
+
+section.experience .description {
+  grid-area: description;
+  max-width: 400px;
+}
+
+section.experience .big-image,
+section.experience .big-image.image-2 {
+  grid-area: big-image-1;
+  width: 88%;
+  /* height: 60%; */
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+}
+
+section.experience .big-image.image-2 {
+  grid-area: big-image-2;
+}
+
+section.experience .info-box,
+section.experience .info-box.box-2 {
+  grid-area: info-box-1;
+  box-sizing: border-box;
+  display: block;
+  width: 150%;
+  /* height: 100%; */
+  height: fit-content;
+  min-height: 0;
+  /* overflow-y: auto; */
+  position: relative;
+  background-color: var(--background);
+  color: var(--paper);
+  padding: 15px;
+  right: 0;
+  transform: none;
+  z-index: 1;
+}
+
+section.experience .info-box.box-2 {
+  grid-area: info-box-2;
+  transform: translateX(-31vw);
+  text-align: right;
+}
+
+section.experience .info-box h2 {
+  font-size: 1.5rem;
+  font-family: Bruno Ace;
+  margin-block: 0;
+  padding-right: 24vw;
+}
+
+section.experience .info-box.box-2 h2 {
+  padding-right: 0;
+  padding-left: 24vw;
+}
+
+section.experience .info-box p {
+  font-size: min(1.5vw, 1rem);
+  padding-right: 24vw;
+  margin-bottom: 0;
+}
+
+section.experience .info-box.box-2 p {
+  padding-right: 0;
+  padding-left: 24vw;
+}
+
+section.experience .see-more {
+  grid-area: see-more;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  color: var(--background);
+}
+
+@media (max-width: 700px) {
+  section.engineering-intro {
+    grid-template-areas:
+      "portrait"
+      "statement";
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding-inline: 1rem;
+    box-sizing: border-box;
+  }
+
+  section.engineering-intro .statement {
+    margin-inline: 0;
+  }
+
+  section.experience .title {
+    grid-template-areas: "title"
+      "type"
+      "tags";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-area: title;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    gap: 0.5rem;
+  }
+
+  section.experience .title h1 {
+    font-size: clamp(2rem, 10vw, 3.5rem);
+    margin-block: 0;
+  }
+
+  section.experience .title .tags {
+    flex-wrap: wrap;
+    transform: none;
+  }
+
+  section.experience {
+    grid-template-areas: "title"
+      "description"
+      "big-image-1"
+      "info-box-1"
+      "big-image-2"
+      "info-box-2"
+      "see-more";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    gap: 1rem;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding-right: 45px;
+    transform: translateX(-45px);
+    /* box-sizing: border-box; */
+    /* padding: 1rem; */
+    /* transform: none; */
+  }
+
+  section.experience .description {
+    max-width: none;
+  }
+
+  section.experience .big-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+
+  section.experience .info-box,
+  section.experience .info-box.box-2 {
+    /* box-sizing: border-box; */
+    width: 100%;
+    transform: none;
+    text-align: left;
+    right: 0;
+    left: 0;
+    padding: 15px;
+  }
+
+  section.experience .info-box p,
+  section.experience .info-box.box-2 p {
+    font-size: 1rem;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  section.experience .see-more {
+    padding-block: 0.5rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  section.experience {
+    grid-template-areas: "title big-image-1 big-image-1"
+      "description big-image-1 big-image-1"
+      "info-box-1 big-image-1 big-image-1"
+      "big-image-2 big-image-1 big-image-1"
+      "big-image-2 info-box-2 info-box-2"
+      "big-image-2 . see-more"
+      ". . see-more";
+    grid-template-rows: 1fr 0.5fr 1fr 0.5fr 1fr 1fr 0.2fr;
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  section.experience--flipped {
+    grid-template-areas: "big-image-1 big-image-1 title"
+      "big-image-1 big-image-1 description"
+      "big-image-1 big-image-1 info-box-1"
+      "big-image-1 big-image-1 big-image-2"
+      "info-box-2 info-box-2 big-image-2"
+      "see-more . big-image-2"
+      "see-more . .";
+    grid-template-rows: 1fr 0.5fr 1fr 0.5fr 1fr 1fr 0.2fr;
+    grid-template-columns: 1fr 1fr 2fr;
+  }
+}

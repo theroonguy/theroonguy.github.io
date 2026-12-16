@@ -13,4 +13,8 @@
   {% feed_meta %}
   <script src="https://kit.fontawesome.com/4102574acc.js" crossorigin="anonymous"></script>
   <title>{{ page.title }}</title>
+
+  {% for stylesheet in page.stylesheets %}
+    <link rel="stylesheet" href="{{ stylesheet | relative_url }}">
+  {% endfor %}
 </head>

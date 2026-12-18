@@ -27,6 +27,7 @@ title: Journal
 
         <div class="journal_list" style="display: grid;">
         {% for journal in sorted_journals %}
+            {% unless journal.status == 'draft' %}
             <a class="journal_bar" href="{{ journal.url }}" style="display:flex; gap:10px">
                 {{ journal.date | date: "%B %-d, %Y"}} | {{ journal.title }}
                 
@@ -36,6 +37,7 @@ title: Journal
                     {% endfor %}
                 {%- endif -%}  
             </a>
+            {% endunless %}
         {% endfor %}
         </div>
     </div>

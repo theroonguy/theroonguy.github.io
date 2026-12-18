@@ -38,7 +38,7 @@ section.engineering-intro .statement {
   /* height: 0.5rem; */
   background-color: var(--experience-background, rgb(235, 173, 129));
   z-index: 3;
-  height: 90vh;
+  height: max(90vh, 700px);
   transform: translateX(-45px);
 }
 
@@ -47,7 +47,7 @@ section.experience {
   isolation: isolate;
   display: grid;
   width: min(90vw, 1400px);
-  height: 90vh;
+  height: max(90vh, 700px);
   margin: auto;
   padding-left: 45px;
   padding-top: 20px;

@@ -132,10 +132,10 @@ section.new_homepage .hover_zone {
   right: 0;
   
   clip-path: polygon(
-    calc(var(--split-center) + (var(--slope-offset) / 2) + var(--split-shift) - 150px) 0,
+    calc(var(--split-center) + (var(--slope-offset) / 2) + var(--split-shift) - 0px) 0,
     100% 0,
     100% 100%,
-    calc(var(--split-center) - (var(--slope-offset) / 2) + var(--split-shift) - 150px) 100%
+    calc(var(--split-center) - (var(--slope-offset) / 2) + var(--split-shift) - 0px) 100%
   );
   width: 100vw;
 }
@@ -250,15 +250,12 @@ section.new_homepage #journal h2 {
   font-weight: 100;
 }
 
-#orange_stripe_buttons {
+/* #orange_stripe_buttons {
   position: absolute;
   top: 50vh;
   left: calc(var(--split-center) + var(--split-shift) - (750px / 2) + 4 * var(--stripe-width) / 5);
   transform: 
-    /* translate(-50%, -50%) */
-    /* translateX(calc(var(--split-center) + (var(--slope-offset) / 2) + var(--split-shift))) */
     rotate(calc(var(--split-angle) - 90deg))
-    /* translateX(-50vh) */
   ;
   transform-origin: top;
   display: flex;
@@ -269,6 +266,16 @@ section.new_homepage #journal h2 {
   z-index: 20;
 
   transition: 0.6s ease;
+} */
+
+#orange_stripe_buttons {
+  position: absolute;
+  bottom: 40vh;
+  right: 25vw;
+  width: 500px;
+  height: fit-content;
+  display: grid;
+  text-align: right;
 }
 
 section.new_homepage .stripe_button {
@@ -278,9 +285,7 @@ section.new_homepage .stripe_button {
   padding: 5px 25px;
   height: 30px;
   color: var(--paper);
-  /* height: fit-content; */
   transition: 0.3s ease;
-  /* width: max-content; */
 }
 
 section.new_homepage .stripe_button:hover {

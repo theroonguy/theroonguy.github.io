@@ -1455,3 +1455,11 @@ mark {
     0 100%
   );
 }
+
+pre {
+  background-color: var(--background);
+  color: var(--paper);
+  overflow-x: auto;
+  padding: 1rem;
+  tab-size: 2;
+}
